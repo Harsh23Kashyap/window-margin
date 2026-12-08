@@ -1,0 +1,9 @@
+# Window Margin — timing explorer
+
+A narrow daylight strip and a visible 04:00 boundary make the scheduling constraint concrete. The opening states that earlier scheduling has a limit and gives the 102/375 exact unattainability count with the authored-data scope. It offers one nominal-target miss and one boundary-limited example. Warm paper, deep green ink and a restrained orange boundary accent keep the visual concept distinct from the provenance workbench.
+
+The Timing desk separates saved policy decisions from a browser-calculated custom time probe. A probability-mass timeline shows authored event atoms, the earliest allowed decision, and raw/clipped selected times. Each metric gives an exact fraction and denominator; conditional delay becomes undefined at zero coverage. The oracle ceiling is labeled as full-support knowledge, not deployable information. An uncertified-but-successful example prevents the visitor from equating lack of a certificate with failure.
+
+Event replay moves through the finite support atoms, not participant days or a sampled clinical trial. Previous/next, range and play/pause stop at the last atom and expose strict ties and covered mass. Evidence filters include every frozen case and preserve distinct outcomes: target unattainable, attainable Sigma-z miss, and target met. JSON exports full case, selected policy, probe and replay state; CSV exports all authored atoms with exact masses and covered flags. All plots have text alternatives; long diagrams/tables scroll within focusable phone regions.
+
+No model, reminder, medical decision or external action runs in the browser. Native source data and figures are excluded. Browser calculations are explicitly distinguished from saved policy results. Error/invalid/empty/recovery states, visible focus, scoped accessibility and actual exports must be checked before publication.
