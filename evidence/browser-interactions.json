@@ -1,0 +1,40 @@
+{
+  "views": [
+    "desk",
+    "replay",
+    "evidence"
+  ],
+  "viewport_phone": [
+    390,
+    844
+  ],
+  "mobile_document_width": 390,
+  "mobile_plot_width": 352,
+  "all_five_policies_checked": true,
+  "filters": {
+    "unattainable": 102,
+    "attainable-miss": 60,
+    "sigma-meets": 213,
+    "guard-certified": 132,
+    "uncertified-met": 141,
+    "target_4_5": 125
+  },
+  "empty_search_reset": true,
+  "show_more": 80,
+  "play_auto_stopped_atom": 4,
+  "no_schedule_reset_disabled": true,
+  "recovery": [
+    "Case request failed (503).",
+    "The saved case failed its checksum.",
+    "Index request failed (503)."
+  ],
+  "all_retries_loaded_context": 26,
+  "focus_outline": "solid",
+  "native_zoom_observed_change": false,
+  "manual_gaps": [
+    "200% zoom",
+    "OS motion emulation",
+    "spoken reader",
+    "full keyboard audit"
+  ]
+}

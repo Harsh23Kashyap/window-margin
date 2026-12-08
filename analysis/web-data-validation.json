@@ -1,0 +1,9 @@
+{
+  "cases": 375,
+  "support_atoms": 1005,
+  "complete_raw_records_equal": true,
+  "all_wrapper_hashes_verified": true,
+  "browser_probe_boundary_states": 3411,
+  "exact_node_helpers_match_independent_python": true,
+  "scientific_rescoring": false
+}

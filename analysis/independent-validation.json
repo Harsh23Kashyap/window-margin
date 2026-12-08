@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "contexts": 375,
+  "exact_support_atoms": 1005,
+  "integer_time_survival_states": 540375,
+  "complete_policy_records": 1875,
+  "all_rounding_inequalities": true,
+  "all_oracle_times": true,
+  "all_certificate_logic": true,
+  "all_null_delays": true,
+  "all_strata": true,
+  "seconds": 0.4751915410015499
+}

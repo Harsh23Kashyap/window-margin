@@ -1,0 +1,74 @@
+{
+  "analytic": {
+    "count": 7,
+    "passed": true
+  },
+  "invalid_inputs_rejected": [
+    "negative_id",
+    "boolean_id",
+    "target_one",
+    "target_zero",
+    "negative_z",
+    "negative_sd",
+    "noninteger_sd",
+    "wrong_mean",
+    "duplicate_atom",
+    "zero_weight",
+    "noninteger_event",
+    "negative_boundary"
+  ],
+  "planted_corruptions": [
+    {
+      "name": "event",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "weight",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "raw_time",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "clip_flag",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "coverage",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "null_delay",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "certificate",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "aggregate",
+      "rejected": true,
+      "case_hash_refreshed": false
+    },
+    {
+      "name": "strict_tie",
+      "rejected": true,
+      "case_hash_refreshed": true
+    },
+    {
+      "name": "oracle_time",
+      "rejected": true,
+      "case_hash_refreshed": true
+    }
+  ],
+  "originals_preserved": true,
+  "seconds": 2.686318874999415
+}

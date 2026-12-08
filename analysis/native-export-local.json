@@ -1,0 +1,28 @@
+{
+  "context": 343,
+  "selection": {
+    "context": 343,
+    "view": "replay",
+    "policy": "sigma-z",
+    "probe_minute": 348,
+    "atom": 2
+  },
+  "complete_case_equal": true,
+  "browser_probe": {
+    "minute": 348,
+    "coverage": "1/2",
+    "conditional_delay_minutes": "156/5",
+    "tie_weight": "2/5",
+    "covered_support_indices": [
+      2,
+      3
+    ],
+    "computed_in_browser": true
+  },
+  "fetched_hashes_verified": true,
+  "json_sha256": "16b2ea07d6861b8fdf4b1734cd9681374662e89dd98c35a3ad24c56edbcdbead",
+  "csv_sha256": "3f4e21582c6ea8823573343afebf8fbed57c8d4b83262e66a708b968fc61bba7",
+  "csv_rows": 4,
+  "csv_columns": 11,
+  "all_fields_verified": true
+}

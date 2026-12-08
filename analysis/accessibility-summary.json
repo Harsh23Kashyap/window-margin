@@ -1,0 +1,49 @@
+{
+  "reports": {
+    "axe-desktop-desk-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ]
+    },
+    "axe-desktop-evidence-final.json": {
+      "violations": 0,
+      "incomplete": []
+    },
+    "axe-desktop-replay-final.json": {
+      "violations": 0,
+      "incomplete": []
+    },
+    "axe-phone-desk-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 23
+        }
+      ]
+    },
+    "axe-phone-evidence-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 124
+        }
+      ]
+    },
+    "axe-phone-replay-final.json": {
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ]
+    }
+  },
+  "scope": "Three current views, desktop and 390px phone; scoped header/main/footer. Incomplete contrast checks remain manual gaps; no spoken-reader or complete-keyboard claim."
+}
