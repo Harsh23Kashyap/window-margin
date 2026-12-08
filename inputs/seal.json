@@ -1,0 +1,11 @@
+{
+  "contexts": 375,
+  "files": {
+    "PROTOCOL.md": "697f14715667d1df9824cb32670b3fe721a25671d1eefb40544881894545c035",
+    "inputs/cohort.json": "32da5e63f44e0c02e9b306ea547e13f035be2299da2f88e4ad1263069c90948f"
+  },
+  "paper_sha256": "5c07c373b6563ef18b869e6c8d6fbf2fb3b4f826f6cf2e6a9a09d5cddf6997c1",
+  "paper_version": "arXiv2507.10798v2",
+  "scheduling_endpoints_scored": false,
+  "upstream_code": "Not identified; independent bounded implementation planned"
+}
